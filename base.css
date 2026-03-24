@@ -1,0 +1,290 @@
+/* ============================================
+   BASE.CSS — Shared foundation
+   ============================================ */
+
+:root {
+  /* Colors — overrideable per brand */
+  --color-bg:        #F5F0EB;
+  --color-bg-alt:    #EDE8E1;
+  --color-surface:   #FFFFFF;
+  --color-border:    rgba(0,0,0,0.08);
+  --color-text:      #1A1714;
+  --color-text-muted:#7A7168;
+  --color-accent:    #C09070;
+  --color-accent-2:  #8B6B50;
+  --color-gold:      #C8A882;
+
+  /* Typography */
+  --font-display:    'Cormorant Garamond', Georgia, serif;
+  --font-body:       'Jost', sans-serif;
+  --font-label:      'Jost', sans-serif;
+
+  /* Spacing */
+  --space-xs:   0.5rem;
+  --space-sm:   1rem;
+  --space-md:   2rem;
+  --space-lg:   4rem;
+  --space-xl:   8rem;
+
+  /* Layout */
+  --max-width:  1280px;
+  --section-pad: 6rem 2rem;
+
+  /* Transitions */
+  --ease:       cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --ease-out:   cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Reset */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+img, video { max-width: 100%; display: block; }
+
+a { color: inherit; text-decoration: none; }
+
+/* Progress Bar */
+.progress-bar {
+  position: fixed;
+  top: 0; left: 0;
+  width: 0%;
+  height: 3px;
+  background: linear-gradient(90deg, var(--color-accent), var(--color-gold));
+  z-index: 9999;
+  transition: width 0.1s linear;
+}
+
+/* Nav */
+.site-nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  padding: 1.25rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 100;
+  transition: background 0.4s var(--ease), backdrop-filter 0.4s;
+}
+.site-nav.scrolled {
+  background: rgba(245, 240, 235, 0.88);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--color-border);
+}
+.nav-logo {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  letter-spacing: 0.08em;
+  color: var(--color-text);
+  font-weight: 600;
+}
+.nav-links {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+}
+.nav-links a {
+  font-family: var(--font-label);
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  transition: color 0.3s;
+}
+.nav-links a:hover { color: var(--color-accent); }
+
+/* Sections */
+section {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 2rem;
+  width: 100%;
+}
+
+/* KPI / Counter Cards */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.kpi-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 1.5rem;
+  padding: 2.5rem 2rem;
+  text-align: center;
+  transition: transform 0.35s var(--ease-out), border-color 0.3s;
+}
+.kpi-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--color-accent);
+}
+.kpi-number {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 6vw, 4.5rem);
+  font-weight: 600;
+  color: var(--color-accent);
+  line-height: 1;
+  margin-bottom: 0.5rem;
+}
+.kpi-label {
+  font-family: var(--font-label);
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+/* Phone Mockup */
+.phone-mockup {
+  width: 280px;
+  height: 560px;
+  background: var(--color-text);
+  border-radius: 44px;
+  padding: 14px;
+  position: relative;
+  box-shadow:
+    0 0 0 2px rgba(255,255,255,0.08),
+    0 40px 80px rgba(0,0,0,0.25),
+    inset 0 0 0 1px rgba(255,255,255,0.05);
+  flex-shrink: 0;
+}
+.phone-notch {
+  position: absolute;
+  top: 14px; left: 50%;
+  transform: translateX(-50%);
+  width: 80px; height: 28px;
+  background: var(--color-text);
+  border-radius: 0 0 20px 20px;
+  z-index: 2;
+}
+.phone-screen {
+  width: 100%;
+  height: 100%;
+  border-radius: 32px;
+  overflow: hidden;
+  background: var(--color-bg-alt);
+}
+.phone-screen video, .phone-screen img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Laptop Mockup */
+.laptop-mockup {
+  width: 560px;
+  flex-shrink: 0;
+}
+.laptop-screen-wrap {
+  background: #1a1714;
+  border-radius: 12px 12px 0 0;
+  padding: 12px;
+  aspect-ratio: 16/10;
+  box-shadow: 0 -4px 30px rgba(0,0,0,0.15);
+}
+.laptop-screen {
+  width: 100%;
+  height: 100%;
+  border-radius: 4px;
+  overflow: hidden;
+  background: var(--color-bg-alt);
+}
+.laptop-base {
+  height: 24px;
+  background: linear-gradient(180deg, #2a2522 0%, #1a1714 100%);
+  border-radius: 0 0 8px 8px;
+}
+.laptop-foot {
+  width: 40%;
+  height: 8px;
+  background: #1a1714;
+  margin: 0 auto;
+  border-radius: 0 0 20px 20px;
+}
+
+/* Cards */
+.card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 1.25rem;
+  overflow: hidden;
+  transition: transform 0.35s var(--ease-out), box-shadow 0.35s;
+}
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+  border-color: var(--color-accent);
+}
+
+/* Section labels */
+.section-label {
+  font-family: var(--font-label);
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.section-label::before {
+  content: '';
+  display: block;
+  width: 2rem;
+  height: 1px;
+  background: var(--color-accent);
+}
+
+/* Display Heading */
+.display-heading {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 7vw, 6rem);
+  font-weight: 400;
+  line-height: 1.0;
+  letter-spacing: -0.02em;
+  color: var(--color-text);
+}
+
+.display-heading em {
+  font-style: italic;
+  color: var(--color-accent);
+}
+
+/* Divider */
+.divider {
+  width: 3rem;
+  height: 1px;
+  background: var(--color-accent);
+  margin: 2rem 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-links { display: none; }
+  .phone-mockup { width: 220px; height: 440px; }
+  .laptop-mockup { width: 100%; }
+  :root { --section-pad: 4rem 1.25rem; }
+}

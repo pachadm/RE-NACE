@@ -1,0 +1,64 @@
+{
+  "brand": "RE-NACE",
+  "tagline": "Vuelve a ti",
+  "subtagline": "Pausa · Centra · Elige",
+  "method": "Método Pau Chadwick",
+  "contact": {
+    "web": "paulinachadwick.cl",
+    "phone": "+56984285085",
+    "email": "paulinachadwick@gmail.com"
+  },
+  "rema": [
+    { "letter": "R", "name": "Relación", "desc": "Cómo te hablas y te tratas" },
+    { "letter": "E", "name": "Energía", "desc": "Tu cuerpo, tu calma, tu descanso" },
+    { "letter": "M", "name": "Misión", "desc": "Dirección y decisiones alineadas" },
+    { "letter": "A", "name": "Abundancia", "desc": "Recibir y sostener lo bueno" }
+  ],
+  "etapas": [
+    { "letter": "R", "name": "Reconocer", "desc": "Aceptar este momento. Algo en ti pide cambio." },
+    { "letter": "E", "name": "Estabilizar", "desc": "Vuelve a estar presente." },
+    { "letter": "N", "name": "Nombrar", "desc": "Traer claridad." },
+    { "letter": "A", "name": "Aliviar", "desc": "Soltar lo que aprieta por dentro." },
+    { "letter": "C", "name": "Crear", "desc": "Hábitos que te sostienen." },
+    { "letter": "E", "name": "Encarnar", "desc": "Vivirlo en el día a día." }
+  ],
+  "herramientas": [
+    { "name": "Barras de Access", "desc": "Calma profunda. Reset mental. Espacio para volver a ti.", "icon": "✦" },
+    { "name": "Respiración", "desc": "Vuelves al cuerpo en minutos. Presencia inmediata.", "icon": "◎" },
+    { "name": "Meditación", "desc": "La presencia se entrena. Un hábito que te sostiene.", "icon": "◇" },
+    { "name": "Journaling", "desc": "Claridad. Dirección. Elegirte en palabras.", "icon": "◈" },
+    { "name": "Ritual Espejo", "desc": "Mirarte con cariño. Autocuidado encarnado.", "icon": "◉" },
+    { "name": "Caminatas", "desc": "Movimiento suave. Integración. Mente más clara.", "icon": "◌" },
+    { "name": "Acuarela", "desc": "Expresar sin explicar. Soltar con color.", "icon": "◫" },
+    { "name": "Coaching TC4", "desc": "Claridad y dirección. Preguntas que aterrizan decisiones.", "icon": "◧" }
+  ],
+  "ciclo": {
+    "total_sesiones": 8,
+    "meses": 6,
+    "bloques": [
+      { "nombre": "Bloque 1", "meses": "Meses 1–2", "sesiones": 4, "frecuencia": "2 sesiones al mes", "foco": "Base + presencia + claridad" },
+      { "nombre": "Bloque 2", "meses": "Meses 3–6", "sesiones": 4, "frecuencia": "1 sesión al mes", "foco": "Integración + sostén" }
+    ]
+  },
+  "ritual_21": [
+    { "min": 2, "desc": "Respiración consciente" },
+    { "min": 3, "desc": "Journaling: ¿qué siento? ¿qué necesito? ¿qué elijo?" },
+    { "min": 3, "desc": "Meditación guiada" },
+    { "min": 2, "desc": "Ritual espejo (skincare con presencia)" }
+  ],
+  "resultados": [
+    "Una forma clara de volver a estar presente cuando te desregulas",
+    "Más claridad para decidir (y menos vuelta mental)",
+    "Un ritual diario instalado (10 min) que se sostiene",
+    "Herramientas concretas para regularte y cuidarte (sin exigencia)",
+    "Un plan simple de sostén para continuar (tu vida, tus ritmos)"
+  ],
+  "sesion_estructura": [
+    "Check-in: cómo estás hoy",
+    "Volvemos a estar presentes",
+    "Herramienta central (Barras / coaching TC4 / meditación)",
+    "Integración (journaling + claridad)",
+    "Decisión (un paso posible)",
+    "Plan 7 días (práctica breve)"
+  ]
+}
